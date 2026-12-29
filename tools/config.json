@@ -1,0 +1,33 @@
+{
+ "n": 6072,
+ "name": "Neighborhood Health Organizer",
+ "function": "Register of scheduled appointments and exams",
+ "palette": "#a3e635",
+ "layout": "calendar",
+ "port": 60720,
+ "defaults": [
+  14.0,
+  9.0,
+  1.0,
+  5.0
+ ],
+ "result": [
+  5,
+  1.0,
+  14.0,
+  64.29
+ ],
+ "inputs": [
+  "Appointments and exams to register",
+  "Already registered and confirmed",
+  "Registered per day",
+  "Days of organizing"
+ ],
+ "outputs": [
+  "Still to register",
+  "Needed per day",
+  "Projected registered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"72\" height=\"66\" rx=\"10\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"6\"/><path d=\"M24 52 h72 M42 20 v18 M78 20 v18\" stroke=\"#a3e635\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M44 76 l12 12 22-24\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}

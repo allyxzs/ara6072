@@ -1,0 +1,10 @@
+name: ara6072
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Health Organizer — Register of scheduled appointments and exams (ARA 6072, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6072:
+    main: src/main.cr
